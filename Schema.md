@@ -20,22 +20,44 @@ In Progress...
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
-| `TBD` | TBD | TBD |
+| `name` | string | not null, indexed, unique |
+| `description` | text |  |
+| `team_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* index on `name, unique: true`
+* index on `team_id`
+* `team_id` references `teams`
 
 ## Tasks
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
-| `TBD` | TBD | TBD |
+| `title` | string | not null, indexed, unique |
+| `body` | text | |
+| `user_id` | integer | indexed, foreign key |
+| `project_id` | integer | indexed, foreign key |
+| `complete` | boolean | not null, indexed |
+| `due_date` | datetime | indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-## Teams (???)
+* index on `title, unique: true`
+* index on `complete`
+* index on `due_date`
+* index on `user_id`
+* index on `project_id`
+* `user_id` references `users`
+* `project_id` references `projects`
+
+## Teams
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
-| `TBD` | TBD | TBD |
+| `team_name` | string | not null, indexed, unique |
+| `description` | text |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* index on `team_name, unique: true`
