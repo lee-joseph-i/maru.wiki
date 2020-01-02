@@ -1,5 +1,4 @@
-`
-{
+`{
    entities: {
      tasks: {
        1: {
@@ -36,5 +35,5 @@
      **To be continued**: []
    },
    session: { currentUserId: 1 }
-}
-`
+}`
+
