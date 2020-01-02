@@ -1,11 +1,11 @@
-`{
+{
    entities: {
      tasks: {
        1: {
          id: 1,
          title: "Create first draft of Supersana schema",
         body: "As a first step towards your FS project, setup a draft of your schema (expect it to evolve as you work on 
-                `your project)",
+                your project)",
          assigneeId: 1,
          creatorId: 1,
          complete: True
@@ -35,4 +35,4 @@
      **To be continued**: []
    },
    session: { currentUserId: 1 }
-}`
+}
