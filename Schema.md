@@ -23,12 +23,14 @@ In Progress...
 | `name` | string | not null, indexed, unique |
 | `description` | text |  |
 | `team_id` | integer | not null, indexed, foreign key |
+| `creator_id` | integer | foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on `name, unique: true`
 * index on `team_id`
 * `team_id` references `teams`
+* `creator_id` references `users`
 
 ## Tasks
 | Column Name        | Data Type           | Details  |
