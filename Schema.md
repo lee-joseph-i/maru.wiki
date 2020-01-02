@@ -36,7 +36,8 @@ In Progress...
 | `id` | integer | not null, primary key|
 | `title` | string | not null, indexed, unique |
 | `body` | text | |
-| `user_id` | integer | indexed, foreign key |
+| `assignee_id` | integer | indexed, foreign key |
+| `creator_id` | integer | foreign key |
 | `project_id` | integer | indexed, foreign key |
 | `complete` | boolean | not null, indexed |
 | `due_date` | datetime | indexed |
@@ -48,7 +49,8 @@ In Progress...
 * index on `due_date`
 * index on `user_id`
 * index on `project_id`
-* `user_id` references `users`
+* `assignee_id` references `users`
+* `creator_id` references `users`
 * `project_id` references `projects`
 
 ## Teams
