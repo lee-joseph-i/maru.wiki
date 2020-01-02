@@ -1,3 +1,4 @@
+```
 {
    entities: {
      tasks: {
@@ -36,4 +37,4 @@
    },
    session: { currentUserId: 1 }
 }
-
+```
