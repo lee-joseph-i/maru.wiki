@@ -9,8 +9,27 @@
                 your project)",
          assigneeId: 1,
          creatorId: 1,
-         complete: True
+         complete: False
          dueDate: 2019-12-31
+       },
+       2: {
+         id: 2,
+         title: "Create sample state",
+         body: "Create an outline of what your app's store will look like. This should be like a store snapshot, with each 
+                slice populated with some dummy data.",
+         assigneeId: 1,
+         creatorId: 1,
+         complete: False
+         dueDate: 2020-1-2
+       },
+       3: {
+         id: 3,
+         title: "Create frontend and backend routes",
+         body: "Create a rough-draft of your frontend and backend routes.",
+         assigneeId: 1,
+         creatorId: 1,
+         complete: False
+         dueDate: 2020-1-3
        },
      },
      users: {
@@ -23,9 +42,23 @@
          createdProjects: [1, 6], 
        }
      },
-     **To be continued**: {
-       
-     }
+     projects: {
+       1: {
+         id: 1,
+         name: "Full Stack Project",
+         description: "Build your first (but not last) FS project - from scratch!",
+         teamId: 1,
+         creatorId: 1,
+         Tasks: [1, 2, 3],
+       }
+     },
+     teams: {
+       1: {
+         id: 1,
+         teamName: "Joe Solo",
+         description: "Ain't nobody praying for me",
+       }
+     },
    },
    ui: {
      loading: true/false
@@ -33,7 +66,6 @@
    errors: {
      login: ["Incorrect username/password combination"],
      titleForm: ["Title cannot be blank"],
-     **To be continued**: []
    },
    session: { currentUserId: 1 }
 }
