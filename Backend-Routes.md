@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### users
-* GET /api/users - returns the user information of displayed Tasks and Projects and (BONUS: for the Task/Project Search feature)
+* GET /api/users - returns the user information of displayed Tasks and Projects and (BONUS: for the People/Task/Project Search feature)
 * POST /api/users - sign up
 
 ### session
