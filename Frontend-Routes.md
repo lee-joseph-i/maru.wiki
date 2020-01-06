@@ -2,29 +2,46 @@ Frontend Routes
 Our components are organized as follows:
 
 * Root
+   * `Login`
+      * (login/signup component goes here)
    * `App`
       * `NavBar`
       * (main component goes here)
-      * `Footer`
+      * `Header`
 
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+The following routes, defined in `Login`, will render the following components:
 
-/
-Splash
-/login
-SessionForm
-/signup
-SessionForm
-/feed
-ChirpIndex
-ChirpIndexItem
-/users/:userId
-ProfileComponent
-ChirpIndex
-ChirpIndexItem
-/chirps/new
-ChirpForm
-/chirps/:chirpId
-ChirpShow
-/chirps/:chirpId/edit
-ChirpForm
+* `/login`
+   * `SessionForm`
+* `/signup`
+   * `SessionForm`
+
+The following routes, defined in `App`, will render components between `NavBar` and `Header`:
+
+* `/home`
+   * `TasksDueSoon`
+   * `RecentProjects`
+
+* `/tasks`
+   * `TaskForm`
+   * `TasksDueToday`
+   * `TasksToday`
+   * `TasksUpcoming`
+
+* `/users/:userId`
+   * `TaskForm`
+   * `ProfileComponent`
+   * `TasksDueToday`
+   * `TasksUpcoming`
+
+* `/projects`
+   * `TaskForm`
+   * `TasksIndex`
+   * `SectionForm`
+   * `SectionsIndex`
+
+* `/teams`
+   * `ProjectsIndex`
+   * `MembersIndex`
+   * `DescriptionShow`
+   * `DescriptionForm`
