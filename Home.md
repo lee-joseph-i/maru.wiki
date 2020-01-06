@@ -1,4 +1,4 @@
-Welcome to the Supersana wiki!
+Welcome to the SuperSana (An Asana clone) wiki!
 
 [Asana](https://asana.com/)
 
