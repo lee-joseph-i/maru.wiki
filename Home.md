@@ -1,6 +1,4 @@
-Welcome to the SuperSana (An Asana clone) wiki!
-
-[Asana](https://asana.com/)
+Welcome to the SuperSana (An [Asana](https://asana.com/) clone) wiki!
 
 [Schema](https://github.com/lee-joseph-i/supersana/wiki/Schema)
 
