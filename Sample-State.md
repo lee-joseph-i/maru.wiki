@@ -37,7 +37,7 @@
          id: 1,
          username: "Joseph Lee",
          profilePic: "** (Look into how image assets are used)** ",
-         Teams: [1],
+         teams: [1],
          createdTasks: [1, 2, 4],
          createdProjects: [1, 6], 
        }
@@ -49,7 +49,7 @@
          description: "Build your first (but not last) FS project - from scratch!",
          teamId: 1,
          creatorId: 1,
-         Tasks: [1, 2, 3],
+         tasks: [1, 2, 3],
        }
      },
      teams: {
