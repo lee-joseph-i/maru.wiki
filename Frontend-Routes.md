@@ -23,13 +23,17 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `RecentProjects`
 
 * `/tasks`
-   * `TaskForm`
+   * `/:taskId
+      * `TaskForm`
+   * `/new
+      * `TaskForm`
    * `TasksDueToday`
    * `TasksToday`
    * `TasksUpcoming`
 
 * `/users/:userId`
-   * `TaskForm`
+   * `/new`
+      * `TaskForm`
    * `ProfileComponent`
    * `TasksDueToday`
    * `TasksUpcoming`
