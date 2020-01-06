@@ -23,17 +23,17 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `RecentProjects`
 
 * `/tasks`
-   * `/:taskId`
-      * `TaskForm`
-   * `/new`
-      * `TaskForm`
+   * `/:taskId` (task show is embedded in tasks index)
+      * `TaskForm` (task edit form is embedded in tasks index)
+   * `/new` 
+      * `TaskForm` (task create form is embedded in tasks index)
    * `TasksDueToday`
    * `TasksToday`
    * `TasksUpcoming`
 
 * `/users/:userId`
    * `/new`
-      * `TaskForm`
+      * `TaskForm` (in the user's show page, new tasks can be created for this user)
    * `ProfileComponent`
    * `TasksDueToday`
    * `TasksUpcoming`
