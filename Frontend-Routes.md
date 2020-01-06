@@ -23,9 +23,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `RecentProjects`
 
 * `/tasks`
-   * `/:taskId
+   * `/:taskId`
       * `TaskForm`
-   * `/new
+   * `/new`
       * `TaskForm`
    * `TasksDueToday`
    * `TasksToday`
