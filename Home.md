@@ -1,6 +1,6 @@
-Welcome to the SuperSana (An [Asana](https://asana.com/) clone) wiki!
+Welcome to the Diet Asana (An [Asana](https://asana.com/) clone) wiki!
 
-[Link to SuperSana Live](https://github.com/lee-joseph-i/supersana/wiki)
+[Link to Diet Asana Live](https://github.com/lee-joseph-i/supersana/wiki)
 
 # SuperSana Design Documents
 
