@@ -1,4 +1,3 @@
-In Progress...
 ## Users
 
 | Column Name        | Data Type           | Details  |
@@ -66,3 +65,15 @@ In Progress...
 | `updated_at` | datetime | not null |
 
 * index on `team_name, unique: true`
+
+## TeamMemberShips
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id` | integer | not null, primary key|
+| `user_id` | integer | foreign key |
+| `team_id` | integer | foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references `users`
+* `team_id` references `teams`
