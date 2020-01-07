@@ -2,15 +2,18 @@ Frontend Routes
 Our components are organized as follows:
 
 * Root
-   * `Login`
-      * (login/signup component goes here)
+   * `Landing`
+      * `Navbar` (login/signup as well as informational dropdowns goes here)
+      * (main component goes here)
    * `App`
       * `NavBar`
       * (main component goes here)
       * `Header`
 
-The following routes, defined in `Login`, will render the following components:
+The following routes, defined in `Landing`, will render the following components under the `NavBar:
 
+* `/`
+   * `Splash` (the root/initial page that introduces the app)
 * `/login`
    * `SessionForm`
 * `/signup`
