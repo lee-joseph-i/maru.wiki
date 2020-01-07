@@ -66,7 +66,7 @@
 
 * index on `team_name, unique: true`
 
-## TeamMemberShips
+## TeamMemberships
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
