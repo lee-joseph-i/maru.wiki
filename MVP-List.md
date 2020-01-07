@@ -1,6 +1,6 @@
 # MVP List
 
-Supersana, an Asana clone, is a web application designed to help teams organize, track, and manage their work.
+Dietsana, an Asana clone, is a web application designed to help teams organize, track, and manage their work.
 
 ### 1. Hosting on Heroku (01/07/2020)
 ### 2. New account creation, login, and guest/demo login (01/09/2020, 2 days)
