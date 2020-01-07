@@ -1,4 +1,4 @@
-## Users
+## `users`
 
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
@@ -15,7 +15,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Projects
+## `projects`
 
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
@@ -32,7 +32,7 @@
 * `team_id` references `teams`
 * `creator_id` references `users`
 
-## Tasks
+## `tasks`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
@@ -55,7 +55,7 @@
 * `creator_id` references `users`
 * `project_id` references `projects`
 
-## Teams
+## `teams`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
@@ -66,7 +66,7 @@
 
 * index on `team_name, unique: true`
 
-## TeamMemberships
+## `teamMemberships`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | `id` | integer | not null, primary key|
