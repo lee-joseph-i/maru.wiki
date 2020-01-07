@@ -4,12 +4,12 @@ Welcome to the SuperSana (An [Asana](https://asana.com/) clone) wiki!
 
 # SuperSana Design Documents
 
-[Schema](https://github.com/lee-joseph-i/supersana/wiki/Schema)
+* [Schema](https://github.com/lee-joseph-i/supersana/wiki/Schema)
 
-[Sample State](https://github.com/lee-joseph-i/supersana/wiki/Sample-State)
+* [Sample State](https://github.com/lee-joseph-i/supersana/wiki/Sample-State)
 
-[MVP List](https://github.com/lee-joseph-i/supersana/wiki/MVPs)
+* [MVP List](https://github.com/lee-joseph-i/supersana/wiki/MVPs)
 
-[Backend Routes](https://github.com/lee-joseph-i/supersana/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/lee-joseph-i/supersana/wiki/Backend-Routes)
 
-[Frontend Routes](https://github.com/lee-joseph-i/supersana/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/lee-joseph-i/supersana/wiki/Frontend-Routes)
