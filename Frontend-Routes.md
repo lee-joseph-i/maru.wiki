@@ -28,7 +28,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
    * `/new` 
       * `TaskForm` (task create form is embedded in tasks index)
    * `TasksDueToday`
-   * `TasksToday`
    * `TasksUpcoming`
 
 * `/users/:userId`
