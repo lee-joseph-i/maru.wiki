@@ -1,5 +1,9 @@
 Welcome to the SuperSana (An [Asana](https://asana.com/) clone) wiki!
 
+[Link to SuperSana Live]()
+
+# SuperSana Design Documents
+
 [Schema](https://github.com/lee-joseph-i/supersana/wiki/Schema)
 
 [Sample State](https://github.com/lee-joseph-i/supersana/wiki/Sample-State)
