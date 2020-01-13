@@ -22,14 +22,15 @@
 | `id` | integer | not null, primary key|
 | `name` | string | not null, indexed, unique |
 | `description` | text |  |
-| `team_id` | integer | not null, indexed, foreign key |
+| `owner_id` | integer | indexed, foreign key |
 | `creator_id` | integer | foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on `name, unique: true`
-* index on `team_id`
-* `team_id` references `teams`
+* index on `owner_id`
+* index on `creator_id`
+* `owner_id` references `users`
 * `creator_id` references `users`
 
 ## `tasks`
