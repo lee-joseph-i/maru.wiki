@@ -33,6 +33,19 @@
 * `owner_id` references `users`
 * `creator_id` references `users`
 
+## `sections`
+
+| Column Name        | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| `id` | integer | not null, primary key|
+| `name` | string | not null |
+| `project_id` | integer | indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* index on `project_id`
+* `project_id` references `projects`
+
 ## `tasks`
 | Column Name        | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
@@ -42,7 +55,8 @@
 | `assignee_id` | integer | indexed, foreign key |
 | `creator_id` | integer | foreign key |
 | `project_id` | integer | indexed, foreign key |
-| `complete` | boolean | not null, indexed |
+| `section_id` | integer | indexed, foreign key |
+| `complete` | boolean | not null, default: false |
 | `due_date` | datetime | indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -50,11 +64,13 @@
 * index on `title, unique: true`
 * index on `complete`
 * index on `due_date`
-* index on `user_id`
+* index on `assignee_id`
 * index on `project_id`
+* index on `section_id`
 * `assignee_id` references `users`
 * `creator_id` references `users`
 * `project_id` references `projects`
+* `section_id` references `sections`
 
 ## `teams`
 | Column Name        | Data Type           | Details  |
